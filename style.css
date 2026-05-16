@@ -1,0 +1,68 @@
+body{
+    background: grey;
+    font-family:'Times New Roman', Times, serif;
+}
+
+header{
+    background: rgb(55, 50, 58);
+    height: 120px;
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+.headertext{
+    color: aliceblue;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   
+}
+.h2{
+    background: rgb(55, 50, 58)
+}
+
+.content{
+    background: rgb(93, 90, 95);
+}
+
+.margenizq{
+    padding-left: 3.5%;
+}
+
+
+#textochico{
+    font-size: smaller;
+    margin-top: -20px;
+}
+
+nav ul li{
+    float:left;
+    list-style: none;
+    margin: 10px;
+    
+}
+
+#paramargen{
+    margin-left: 34.5%;
+    border: 5px;
+}
+
+nav{
+    height: 100%;
+    width: 100%; 
+    text-align: center;
+}
+
+.clearfix{
+    clear: both;
+}
+
+footer{
+    background: rgb(55, 50, 58);
+    height: 40px;
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 43.5%;
+    padding-top: 1px;
+    padding-bottom: 4px;
+}
